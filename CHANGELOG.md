@@ -1,4 +1,4 @@
-﻿# Changelog
+# Changelog
 
 ## v1.0.0
 
@@ -14,6 +14,7 @@
 包含：
 
 - 虚构示例（`examples/make_synthetic.py`），可在无真实数据的情况下跑通全流程
+- **使用边界**（README「使用边界」+ SKILL.md §0 第 6 条）：禁止冒充他人发言、AI 生成内容须标识、数据处理责任
 - `references/METHOD.md`：口径、评测三代、六个反直觉结论、12 个反模式
 - `references/FACTS.md`：facts.json 字段表、最小骨架、四条硬规则、常见错误
 - GitHub Actions 冒烟（Linux + Windows × Python 3.9/3.12）
