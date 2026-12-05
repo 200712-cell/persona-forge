@@ -11,7 +11,7 @@ description: 从一份聊天记录（QQ / 微信 / 任意导出）生成聊天�
 |---|---|
 | `甲_语气包.md` | 甲怎么说话：条数、长度、标点、笑、问号、口头禅、场合差异 |
 | `乙_语气包.md` | 同上，乙的 |
-| `共同记忆包_甲×乙.md` | 两人之间**唯一的事实源**：谁是谁、发生过什么、数字都指什么 |
+| `共同记忆包_甲 × 乙.md` | 两人之间**唯一的事实源**：谁是谁、发生过什么、数字都指什么 |
 
 再跑三类评测（接话测试、人机盲测、判官评分），最后生成三份交互版 HTML。
 
@@ -98,7 +98,7 @@ python scripts/03_packs.py --work work --facts facts.json --out out \
   --label-a 甲 --label-b 乙
 ```
 
-产出 `out/甲_语气包.md`、`out/乙_语气包.md`、`out/共同记忆包_甲×乙.md`、`out/探针_甲×乙.md`。
+产出 `out/甲_语气包.md`、`out/乙_语气包.md`、`out/共同记忆包_甲 × 乙.md`、`out/探针_甲 × 乙.md`。
 
 三份文档的结构是固定的：
 
@@ -165,7 +165,7 @@ python scripts/04_eval.py score --truth eval/blind/truth.json --pred eval/j1.jso
 ```bash
 python scripts/05_ui.py \
   --pack out/甲_语气包.md out/乙_语气包.md \
-  --memory out/共同记忆包_甲×乙.md \
+  --memory "out/共同记忆包_甲 × 乙.md" \
   --out out --ver v1.0
 ```
 
@@ -216,7 +216,8 @@ python scripts/06_check.py --out out --work work --names names.txt
 ```
 persona-forge/
 ├── SKILL.md                  ← 本文件
-├── README.md
+├── README.md                 先看这个（安装、快速开始）
+├── USAGE.md                  每一步要你做什么、产物怎么用
 ├── LICENSE
 ├── scripts/
 │   ├── chatio.py             解析 / 清洗 / 脱敏 / 分轮 / ID

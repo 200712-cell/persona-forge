@@ -10,6 +10,8 @@
 
 > 只处理你自己有权处理的聊天记录。工具默认脱敏，产物里不写真名；但它不能替你判断你有没有这个权利。
 
+> 第一次用，先读 **[USAGE.md](USAGE.md)**：每一步要你做什么、拿到的东西怎么用。
+
 ## 使用边界
 
 这个包用来**理解**一段关系里的说话方式，不用来**冒充**那个人。
@@ -59,7 +61,7 @@ python scripts/04_eval.py manual --out eval/judge_manual.md
 
 # 6. 交互版 + 验收
 python scripts/05_ui.py --pack out/甲_语气包.md out/乙_语气包.md \
-                        --memory out/共同记忆包_甲×乙.md --out out --ver v1.0
+                        --memory "out/共同记忆包_甲 × 乙.md" --out out --ver v1.0
 python scripts/06_check.py --out out --work work
 ```
 

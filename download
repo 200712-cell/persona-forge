@@ -1,0 +1,23 @@
+# 运行产物
+run/
+work/
+out/
+eval/
+*.local.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 聊天记录本身：永远不要提交
+chat*.html
+聊天记录*
+*.txt
+!examples/names.example.txt
